@@ -1,4 +1,4 @@
-![граф drawio](https://github.com/user-attachments/assets/6098e0b0-a3e5-433e-b700-b38a312f1c86)
+![граф drawio](https://github.com/user-attachments/assets/6098e0b0-a3e5-433e-b700-b38a312f1c86)  
   
 Комментарий по графу:  
 1.Запуск приложения  
